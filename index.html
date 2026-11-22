@@ -9,11 +9,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
-/* Layout: a short heading over two link cards, centred on the page; the cards sit side by side when there's room. */
+/* Layout: two sections, each a short heading over two link cards, centred on the page; the cards sit side by side when there's room. */
 :root { color-scheme: dark; --bg: #070d1a; --panel: rgba(147, 160, 181, 0.07); --line: rgba(147, 160, 181, 0.26); --ink: #e3e9f2; --soft: #93a0b5; --accent: #5fd0dc; }
 html, body { min-height: 100%; margin: 0; background: var(--bg); color: var(--ink); font: 400 15px/1.5 "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
 main { max-width: 760px; margin: 0 auto; padding: max(12vh, 48px) 20px 48px; }
 h1 { margin: 0 0 6px; font: 600 26px/1.2 "IBM Plex Sans", system-ui, sans-serif; }
+h2 { margin: 44px 0 6px; font: 600 19px/1.25 "IBM Plex Sans", system-ui, sans-serif; }
 p { margin: 0; color: var(--soft); }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 28px; }
 a.card { display: block; padding: 18px 18px 20px; color: inherit; text-decoration: none; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; transition: border-color 0.15s, background 0.15s; }
@@ -28,6 +29,12 @@ a.card:hover, a.card:focus-visible { border-color: var(--accent); background: rg
   <div class="cards">
     <a class="card" href="messier/"><b>Messier Calendar</b><p>When each of the 110 Messier objects is highest in the night sky.</p></a>
     <a class="card" href="planets/"><b>Planet Calendar</b><p>When each planet rises, is highest and sets.</p></a>
+  </div>
+  <h2>The Milky Way</h2>
+  <p>Where the galaxy lies in your sky, at any moment of any night, for wherever you are.</p>
+  <div class="cards">
+    <a class="card" href="milky-way/"><b>Milky Way Unrolled</b><p>The whole Milky Way laid flat, with your horizon moving across it as a wave.</p></a>
+    <a class="card" href="searchlight/"><b>Galaxy Searchlight</b><p>The galaxy from above, with the half over your horizon lit as a beam that sweeps round through the night.</p></a>
   </div>
 </main>
 </body>
