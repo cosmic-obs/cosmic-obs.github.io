@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#070d1a">
-<title>Night-sky calendars</title>
+<title>Night-sky calendar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
-/* Layout: two sections, each a short heading over two link cards, centred on the page; the cards sit side by side when there's room. */
+/* Layout: two sections, each a short heading over link cards (the calendar's four editions, then the two Milky Way views), centred on the page; the cards sit side by side when there's room. */
 :root { color-scheme: dark; --bg: #070d1a; --panel: rgba(147, 160, 181, 0.07); --line: rgba(147, 160, 181, 0.26); --ink: #e3e9f2; --soft: #93a0b5; --accent: #5fd0dc; }
 html, body { min-height: 100%; margin: 0; background: var(--bg); color: var(--ink); font: 400 15px/1.5 "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
 main { max-width: 760px; margin: 0 auto; padding: max(12vh, 48px) 20px 48px; }
@@ -24,13 +24,13 @@ a.card:hover, a.card:focus-visible { border-color: var(--accent); background: rg
 </head>
 <body>
 <main>
-  <h1>Night-sky calendars</h1>
-  <p>Year-long charts of what is up, night by night, for wherever you are. Each opens into a view of the sky overhead.</p>
+  <h1>Night-sky calendar</h1>
+  <p>A year-long chart of what is up, night by night, for wherever you are, in four editions. Each starts with its own part of the sky drawn and has the others in its menus, opens into a view of the sky overhead, and prints as a poster.</p>
   <div class="cards">
-    <a class="card" href="messier/"><b>Messier Calendar</b><p>When each of the 110 Messier objects is highest in the night sky.</p></a>
     <a class="card" href="calendar/planets/"><b>Planet Calendar</b><p>When each planet rises, is highest and sets.</p></a>
     <a class="card" href="calendar/moon/"><b>Moon Calendar</b><p>When the Moon rises, is highest and sets, with its phases and the light it casts.</p></a>
     <a class="card" href="calendar/milky-way/"><b>Milky Way Calendar</b><p>When the galaxy's centre is up, and when its plane stands upright or lies low round the horizon.</p></a>
+    <a class="card" href="calendar/messier/"><b>Messier Calendar</b><p>When each of the 110 Messier objects is highest in the night sky, by kind or one by one.</p></a>
   </div>
   <h2>The Milky Way</h2>
   <p>Where the galaxy lies in your sky, at any moment of any night, for wherever you are.</p>
